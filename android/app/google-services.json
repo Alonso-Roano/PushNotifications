@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "157385581332",
+    "project_id": "pushnotificat-11f4a",
+    "storage_bucket": "pushnotificat-11f4a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:157385581332:android:57ed19ea129ec85492d801",
+        "android_client_info": {
+          "package_name": "com.example.push_notifications"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBS64aj9G21kBE5-yrjO9WRegUNo4ks3MA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:157385581332:android:5239f4e2fa8130fb92d801",
+        "android_client_info": {
+          "package_name": "com.example.turismo_notificaciones"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBS64aj9G21kBE5-yrjO9WRegUNo4ks3MA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
